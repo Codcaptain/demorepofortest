@@ -1,0 +1,12 @@
+{
+    "name":"meenakhsi",
+    "stream":"UI5",
+    "isAdmin":true,
+    "license":null,
+    "Teck":["ui5","react","nodejs","wewe"],
+    "project":{
+        "imo":"ui5 ft",
+        "ranpak":"ui5 sde",
+        "comming":["proj1","project2",{"a":"project3"}]
+    }
+}

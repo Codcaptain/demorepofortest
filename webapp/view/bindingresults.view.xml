@@ -1,0 +1,25 @@
+<mvc:View controllerName="com.incture.project1.controller.bindingresults"
+    xmlns:html="http://www.w3.org/1999/xhtml"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form">
+    <Page title="bindingresults" showNavButton="true" navButtonPress="back" >
+        <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="3" emptySpanM="3">
+            <f:content>
+
+                <Label required="true"  text="Customer Id" />
+                <Text id="txtid1" text="{empid}"/>
+                <Label text="Customer Name" required="true"/>
+                <Text id="txtname1" text="{empname}" />
+                <Label text="Contact Name" required="true"/>
+                <Text id="txtdesg1" text="{empdesg}"/>
+                <Label text="Address" required="true"/>
+                <Text id="txtmail1" text="{empemail}"/>
+                <Label text="City" required="true"/>
+                <Text id="txtskill1" text="{empskill}"/>
+            </f:content>
+        </f:SimpleForm>
+    </Page>
+</mvc:View>
+
